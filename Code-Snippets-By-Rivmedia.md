@@ -1,1 +1,0 @@
-Small Selection of helpful code snippets
